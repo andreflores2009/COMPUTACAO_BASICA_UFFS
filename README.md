@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35635377/README.md)
+[README.md](https://github.com/user-attachments/files/35635506/README.md)
 # 💻 Computação Básica — UFFS
 
 ![UFFS](https://img.shields.io/badge/Universidade-UFFS-006633?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![C](https://img.shields.io/badge/Linguagem_C-00599C?style=for-the-badge&logo=c&logoColor=white) ![Semestre](https://img.shields.io/badge/Semestre-2026.2-006633?style=for-the-badge)
@@ -20,8 +20,10 @@ A disciplina de Computação Básica apresenta os fundamentos da lógica de prog
 | Curso                 | Bacharelado em Ciência da Computação         |
 | Componente curricular | Computação Básica – GEX1058                  |
 | Semestre              | 2026.2                                       |
-| Professor             | André Flores dos Santos                      |
+| Professores           | André Flores dos Santos e André Schaeffer    |
 | Linguagens            | C e Python                                   |
+
+No semestre letivo 2026.2, a disciplina foi assumida pelo professor André Flores dos Santos em conjunto com o professor André Schaeffer.
 
 ## 🎯 Conteúdos abordados
 
@@ -37,25 +39,7 @@ A disciplina de Computação Básica apresenta os fundamentos da lógica de prog
 
 ## 📂 Materiais e exemplos
 
-Os códigos são organizados em pastas por aula, com exemplos desenvolvidos para facilitar o acompanhamento dos conteúdos e a prática individual.
-
-| Aula                | Conteúdo                                                                |
-|---------------------|-------------------------------------------------------------------------|
-| Aula 01             | Vetores                                                                 |
-| Aula 02             | Matrizes                                                                |
-| Aula 03             | Funções e procedimentos em Python                                       |
-| [Aula 04](./AULA04) | Algoritmos recursivos e passagem de parâmetros por referência ao objeto |
-
-### Aula 04 — Exemplos práticos
-
-| Exemplo | Conteúdo                      |
-|---------|-------------------------------|
-| 01      | Contagem regressiva recursiva |
-| 02      | Fatorial recursivo            |
-| 03      | Soma recursiva                |
-| 04      | Objetos imutáveis             |
-| 05      | Objetos mutáveis – Vetor      |
-| 06      | Objetos mutáveis – Matriz     |
+Os materiais e códigos deste repositório estão organizados em pastas por aula. Acesse a pasta correspondente ao conteúdo estudado para consultar os exemplos e acompanhar as atividades da disciplina.
 
 ## 🚀 Como utilizar o repositório
 
@@ -74,7 +58,7 @@ git clone https://github.com/andreflores2009/COMPUTACAO_BASICA_UFFS.git
 Para executar um exemplo em Python, abra o terminal na pasta do arquivo e utilize:
 
 ``` bash
-python 01_contagem_regressiva.py
+python nome_do_arquivo.py
 ```
 
 É necessário ter o [Python](https://www.python.org/downloads/) instalado. Para os exemplos em C, utilize um compilador compatível com a linguagem.
@@ -83,12 +67,9 @@ python 01_contagem_regressiva.py
 
 Os exemplos deste repositório complementam os materiais disponibilizados no SIGAA. Recomenda-se compreender cada etapa dos algoritmos, realizar testes de mesa e praticar a escrita de códigos, evitando apenas copiar as soluções.
 
-## 👨‍🏫 Professor e contato
+## 📧 Dúvidas e contato
 
-**André Flores dos Santos**  
-Professor do curso de Ciência da Computação  
-Universidade Federal da Fronteira Sul — Campus Erechim  
-E-mail: [<andre.flores@uffs.edu.br>](mailto:andre.flores@uffs.edu.br)
+Em caso de dúvidas sobre os materiais ou códigos disponibilizados neste repositório, entre em contato com o professor André Flores dos Santos pelo e-mail institucional: [andre.flores@uffs.edu.br](mailto:andre.flores@uffs.edu.br).
 
 ------------------------------------------------------------------------
 
